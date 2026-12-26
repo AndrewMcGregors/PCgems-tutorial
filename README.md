@@ -30,11 +30,11 @@ Click the play-arrow icon at the top to start the emulator.<BR>
 <BR><IMG SRC="pics/0103.jpg" WIDTH=800 HEIGHT=600><BR>
 <BR>Now the emulator is running.<BR>
 
-<BR><IMG SRC="0104.JPG" WIDTH=800 HEIGHT=600><BR>
+<BR><IMG SRC="pics/0104.JPG" WIDTH=800 HEIGHT=600><BR>
 <BR>PCgems loves old games, so you can check out one of the 
 most famous games of the 90s.<BR>
 
-<BR><IMG SRC="0105.JPG" WIDTH=800 HEIGHT=600><BR>
+<BR><IMG SRC="pics/0105.JPG" WIDTH=800 HEIGHT=600><BR>
 <BR>But we are here to install Microsoft Windows 95/98 on a Socket 7 
 machine, not to play games. <BR>
 So, click on the green button and open the Remote Control. <BR>
@@ -42,20 +42,20 @@ Then click on the hand icon and pause the emulator.<BR>
 Finally click on the floppy icon to open the floppy change box. <BR>
 Select "Change drive A:" and confirm by clicking the save-to-disc icon.<BR>
 
-<BR><IMG SRC="0106.JPG" WIDTH=800 HEIGHT=600><BR>
+<BR><IMG SRC="pics/0106.JPG" WIDTH=800 HEIGHT=600><BR>
 <BR>In the floppy listbox, select the FreeDOS boot disc and confirm 
 clicking the save-to-disc icon.<BR>
 
-<BR><IMG SRC="0107.JPG" WIDTH=800 HEIGHT=600><BR>
+<BR><IMG SRC="pics/0107.JPG" WIDTH=800 HEIGHT=600><BR>
 <BR>Now click on the flash icon to restart PCgems.<BR>
 
-<BR><IMG SRC="0108.JPG" WIDTH=800 HEIGHT=600><BR>
+<BR><IMG SRC="pics/0108.JPG" WIDTH=800 HEIGHT=600><BR>
 <BR>Now wait until the FreeDOS loads...<BR>
 
-<BR><IMG SRC="0109.JPG" WIDTH=800 HEIGHT=600><BR>
+<BR><IMG SRC="pics/0109.JPG" WIDTH=800 HEIGHT=600><BR>
 <BR>... and reaches the command prompt.<BR>
 
-<BR><IMG SRC="0110.JPG" WIDTH=800 HEIGHT=600><BR>
+<BR><IMG SRC="pics/0110.JPG" WIDTH=800 HEIGHT=600><BR>
 <BR>A little pause before starting with Microsoft Windows 95/98 
 installation. <BR>
 If you need to change PCgems screen size to 800x600
