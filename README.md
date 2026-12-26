@@ -1,9 +1,6 @@
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
 <HTML>
 
-<HEAD>
-<TITLE>How to install Windows 95/98 on a Sochet 7 machine</TITLE>
-</HEAD>
 
 <BODY>
 <H1>How to install Microsoft Windows 95/98 on a Sochet 7 machine</H1>
