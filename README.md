@@ -10,7 +10,7 @@
 <BR>If you followed the installation instructions on the PCgems GitHub website, <BR>
 you should now have the following files on your disk:<BR>
 
-<BR><IMG SRC="0100.jpg"><BR>
+<BR><IMG SRC="pics/0100.jpg"><BR>
 <BR>Now double-click on the edition that best suits your computer.<BR>
 For Windows XP, Vista and 7 the suggested edition is 32 bit; <BR>
 for Windows 8/10/11 choose 64 bit. <BR>
@@ -23,11 +23,11 @@ the PCgems Model Selection will appear on the screen.<BR>
 left box, the Gigabyte GA-586VX model; <BR>
 confirm by clicking the save-to-disc icon.<BR>
 
-<BR><IMG SRC="0102.JPG" WIDTH=800 HEIGHT=600><BR>
+<BR><IMG SRC="pics/0102.jpg" WIDTH=800 HEIGHT=600><BR>
 <BR>Now we are again to the PCgems Configuration Manager.<BR>
 Click the play-arrow icon at the top to start the emulator.<BR>
 
-<BR><IMG SRC="0103.JPG" WIDTH=800 HEIGHT=600><BR>
+<BR><IMG SRC="pics/0103.jpg" WIDTH=800 HEIGHT=600><BR>
 <BR>Now the emulator is running.<BR>
 
 <BR><IMG SRC="0104.JPG" WIDTH=800 HEIGHT=600><BR>
