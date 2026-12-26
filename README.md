@@ -18,7 +18,7 @@ The PCgems Configuration Manager will appear on the screen. <BR>
 Now click on the icon at the top right with the computer image;<BR>
 the PCgems Model Selection will appear on the screen.<BR>
 
-<BR><IMG SRC="0101.JPG" WIDTH=800 HEIGHT=600><BR>                                                                                                                                                                                                                                                                                                                                              
+<BR><IMG SRC="pics/0101.jpg" WIDTH=800 HEIGHT=600><BR>                                                                                                                                                                                                                                                                                                                                              
 <BR>In the Socket listbox select the PGA 321 Socket 7 and then, in the
 left box, the Gigabyte GA-586VX model; <BR>
 confirm by clicking the save-to-disc icon.<BR>
