@@ -10,7 +10,7 @@
 <BR>If you followed the installation instructions on the PCgems GitHub website, <BR>
 you should now have the following files on your disk:<BR>
 
-<BR><IMG SRC="0100.JPG" WIDTH=800 HEIGHT=600><BR>
+<BR><IMG SRC="0100.JPG"><BR>
 <BR>Now double-click on the edition that best suits your computer.<BR>
 For Windows XP, Vista and 7 the suggested edition is 32 bit; <BR>
 for Windows 8/10/11 choose 64 bit. <BR>
