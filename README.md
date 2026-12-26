@@ -307,7 +307,7 @@ Click the flash icon and restart the emulator.<BR>
 
 <BR><IMG SRC="pics/0170.jpg" WIDTH=800 HEIGHT=600><BR>
 <BR>Wait until FreeDOS loads. <BR>
-Then type format C: and press enter.<BR>
+Then type "format C:" and press enter.<BR>
 
 <BR><IMG SRC="pics/0171.jpg" WIDTH=800 HEIGHT=600><BR>
 <BR>Confirm the command by typing "YES"  and press enter.<BR>
