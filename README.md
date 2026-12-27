@@ -1,10 +1,12 @@
 <HTML>
 
 <BODY>
-<H1>How to install Microsoft Windows 95/98 on a Socket 7 machine</H1>
+<H1>How to install your first operating system on a Socket 7 machine</H1>
 
 <P><H4>
 
+<BR>In this brief tutorial we will see how to install Microsoft Windows 95/98<BR> 
+on a Socket 7 machine in 40 simple steps.<BR>
 <BR>If you followed the installation instructions on the PCgems repository, <BR>
 you should now have the following files on your disk:<BR>
 
