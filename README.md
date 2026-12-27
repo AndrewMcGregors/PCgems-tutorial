@@ -1,7 +1,7 @@
 <HTML>
 
 <BODY>
-<H1>How to install your first operating system on a Socket 7 machine</H1>
+<H1>How to use PCgems to install your first operating system on a Socket 7 machine</H1>
 
 <P><H4>
 
