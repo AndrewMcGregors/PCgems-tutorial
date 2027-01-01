@@ -150,14 +150,14 @@ Then confirm by clicking the save-to-disc icon.<BR>
 <BR>If the screen remains black for a long time...<BR>
 
 <BR><IMG SRC="pics/0136.jpg" WIDTH=800 HEIGHT=600><BR>
-<BR>...we can try an hard reset clicking the flash icon in the 
+<BR>...we can try an hard reset by clicking the flash icon in the 
 Remote Control...<BR>
 
 <BR><IMG SRC="pics/0137.jpg" WIDTH=800 HEIGHT=600><BR>
 <BR>...and continue the installation...<BR>
 
 <BR><IMG SRC="pics/0138.jpg" WIDTH=800 HEIGHT=600><BR>
-<BR>...and let Microsoft Windows 95/98 configuring the devices 
+<BR>...and let Microsoft Windows 95/98 configure the devices 
 for us...<BR>
 
 <BR><IMG SRC="pics/0139.jpg" WIDTH=800 HEIGHT=600><BR>
